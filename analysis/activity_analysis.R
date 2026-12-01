@@ -61,6 +61,7 @@ cat("\nBatch-adjusted model:\n")
 print(summary(batch_adjusted))
 
 #comment
+#comment2
 
 # Export ----
 
